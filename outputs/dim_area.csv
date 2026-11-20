@@ -1,0 +1,439 @@
+area_id,area,county,area_level
+1,"Abbeyfeale, Limerick",Limerick,local area
+2,"Annacotty, Limerick",Limerick,local area
+3,"Arbour Hill, Dublin 7",Dublin,local area
+4,"Ardee, Louth",Louth,local area
+5,"Arklow, Wicklow",Wicklow,local area
+6,"Artane, Dublin 5",Dublin,local area
+7,"Ashbourne, Meath",Meath,local area
+8,"Ashtown, Dublin 15",Dublin,local area
+9,"Athboy, Meath",Meath,local area
+10,"Athenry, Galway",Galway,local area
+11,"Athlone, Roscommon",Roscommon,local area
+12,"Athlone, Westmeath",Westmeath,local area
+13,"Athy, Kildare",Kildare,local area
+14,"Aungier Street, Dublin 2",Dublin,local area
+15,"Bailieborough, Cavan",Cavan,local area
+16,"Balbriggan, Dublin",Dublin,local area
+17,"Baldoyle, Dublin 13",Dublin,local area
+18,"Balgriffin, Dublin 13",Dublin,local area
+19,"Ballaghaderreen, Roscommon",Roscommon,local area
+20,"Ballina, Mayo",Mayo,local area
+21,"Ballina, Tipperary",Tipperary,local area
+22,"Ballinasloe, Galway",Galway,local area
+23,"Ballincollig, Cork",Cork,local area
+24,"Ballinode, Sligo",Sligo,local area
+25,"Ballinrobe, Mayo",Mayo,local area
+26,"Ballinteer, Dublin 16",Dublin,local area
+27,"Ballintemple, Cork",Cork,local area
+28,"Ballinure, Cork",Cork,local area
+29,"Ballisodare, Sligo",Sligo,local area
+30,"Ballsbridge, Dublin 4",Dublin,local area
+31,"Ballybane, Galway",Galway,local area
+32,"Ballybay, Monaghan",Monaghan,local area
+33,"Ballybofey, Donegal",Donegal,local area
+34,"Ballybrit, Galway",Galway,local area
+35,"Ballyconnell, Cavan",Cavan,local area
+36,"Ballycullen, Dublin 24",Dublin,local area
+37,"Ballyfermot, Dublin 10",Dublin,local area
+38,"Ballyhaunis, Mayo",Mayo,local area
+39,"Ballyjamesduff, Cavan",Cavan,local area
+40,"Ballymahon, Longford",Longford,local area
+41,"Ballymote, Sligo",Sligo,local area
+42,"Ballymun, Dublin 11",Dublin,local area
+43,"Ballymun, Dublin 9",Dublin,local area
+44,"Ballytivnan, Sligo",Sligo,local area
+45,"Ballytruckle, Waterford",Waterford,local area
+46,"Baltinglass, Wicklow",Wicklow,local area
+47,"Banagher, Offaly",Offaly,local area
+48,"Bandon, Cork",Cork,local area
+49,"Bantry, Cork",Cork,local area
+50,"Barna, Galway",Galway,local area
+51,"Beaumont, Dublin 9",Dublin,local area
+52,"Belmullet, Mayo",Mayo,local area
+53,"Belturbet, Cavan",Cavan,local area
+54,"Bettystown, Meath",Meath,local area
+55,"Birr, Offaly",Offaly,local area
+56,"Bishopstown, Cork",Cork,local area
+57,"Blackpool, Cork",Cork,local area
+58,"Blackrock, Cork",Cork,local area
+59,"Blackrock, Dublin",Dublin,local area
+60,"Blanchardstown, Dublin 15",Dublin,local area
+61,"Blarney, Cork",Cork,local area
+62,"Blessington, Wicklow",Wicklow,local area
+63,"Bohermore, Galway",Galway,local area
+64,"Booterstown, Dublin",Dublin,local area
+65,"Boyle, Roscommon",Roscommon,local area
+66,"Bray, Wicklow",Wicklow,local area
+67,"Bunclody, Wexford",Wexford,local area
+68,"Buncrana, Donegal",Donegal,local area
+69,"Bundoran, Donegal",Donegal,local area
+70,"Cabinteely, Dublin 18",Dublin,local area
+71,"Cabra, Dublin 7",Dublin,local area
+72,"Cahir, Tipperary",Tipperary,local area
+73,"Callan, Kilkenny",Kilkenny,local area
+74,"Canada Street, Waterford",Waterford,local area
+75,Carlow,Carlow,county
+76,Carlow Town,Carlow,town
+77,"Carndonagh, Donegal",Donegal,local area
+78,"Carpenterstown, Dublin 15",Dublin,local area
+79,"Carrick-On-Shannon, Leitrim",Leitrim,local area
+80,"Carrick-On-Suir, Tipperary",Tipperary,local area
+81,"Carrickmacross, Monaghan",Monaghan,local area
+82,"Carrickmines, Dublin 18",Dublin,local area
+83,"Carrigaline, Cork",Cork,local area
+84,"Carrigtwohill, Cork",Cork,local area
+85,"Cashel, Tipperary",Tipperary,local area
+86,"Castle Place, Waterford",Waterford,local area
+87,"Castlebar, Mayo",Mayo,local area
+88,"Castleblayney, Monaghan",Monaghan,local area
+89,"Castlecomer, Kilkenny",Kilkenny,local area
+90,"Castleconnell, Limerick",Limerick,local area
+91,"Castledermot, Kildare",Kildare,local area
+92,"Castleisland, Kerry",Kerry,local area
+93,"Castleknock, Dublin 15",Dublin,local area
+94,"Castlemartyr, Cork",Cork,local area
+95,"Castlepollard, Westmeath",Westmeath,local area
+96,"Castlerea, Roscommon",Roscommon,local area
+97,"Castletroy, Limerick",Limerick,local area
+98,Cavan,Cavan,county
+99,Cavan Town,Cavan,town
+100,"Celbridge, Kildare",Kildare,local area
+101,"Chapelizod, Dublin 20",Dublin,local area
+102,"Charlemont Street, Dublin 2",Dublin,local area
+103,"Charlestown, Mayo",Mayo,local area
+104,"Charleville, Cork",Cork,local area
+105,"Cherry Orchard, Dublin 10",Dublin,local area
+106,"Christchurch, Dublin 8",Dublin,local area
+107,"Churchtown, Dublin 14",Dublin,local area
+108,"Citywest, Dublin 24",Dublin,local area
+109,"Clane, Kildare",Kildare,local area
+110,"Clara, Offaly",Offaly,local area
+111,Clare,Clare,county
+112,"Claregalway, Galway",Galway,local area
+113,"Claremorris, Mayo",Mayo,local area
+114,"Clifden, Galway",Galway,local area
+115,"Clonakilty, Cork",Cork,local area
+116,"Clonard, Wexford",Wexford,local area
+117,"Clondalkin, Dublin 22",Dublin,local area
+118,"Clonee, Dublin 15",Dublin,local area
+119,"Clonee, Meath",Meath,local area
+120,"Clongriffin, Dublin 13",Dublin,local area
+121,"Clonliffe, Dublin 3",Dublin,local area
+122,"Clonmel, Tipperary",Tipperary,local area
+123,"Clonsilla, Dublin 15",Dublin,local area
+124,"Clonskeagh, Dublin 14",Dublin,local area
+125,"Clontarf, Dublin 3",Dublin,local area
+126,"Cloyne, Cork",Cork,local area
+127,"Cobh, Cork",Cork,local area
+128,"Collooney, Sligo",Sligo,local area
+129,"Coolmine, Dublin 15",Dublin,local area
+130,"Cootehill, Cavan",Cavan,local area
+131,"Corbally, Limerick",Limerick,local area
+132,Cork,Cork,county
+133,Cork City,Cork,town
+134,"Cork Road, Waterford",Waterford,local area
+135,"Cork Street, Dublin 8",Dublin,local area
+136,"Crosshaven, Cork",Cork,local area
+137,"Crumlin, Dublin 12",Dublin,local area
+138,"Dalkey, Dublin",Dublin,local area
+139,"Dartry, Dublin 6",Dublin,local area
+140,"Delgany, Wicklow",Wicklow,local area
+141,"Dingle, Kerry",Kerry,local area
+142,"Dock Road, Limerick",Limerick,local area
+143,"Dolphins Barn, Dublin 8",Dublin,local area
+144,"Donabate, Dublin",Dublin,local area
+145,"Donaghmede, Dublin 13",Dublin,local area
+146,Donegal,Donegal,county
+147,Donegal Town,Donegal,town
+148,"Donnybrook, Dublin 4",Dublin,local area
+149,"Dooradoyle, Limerick",Limerick,local area
+150,"Doughiska, Galway",Galway,local area
+151,"Douglas, Cork",Cork,local area
+152,"Drimnagh, Dublin 12",Dublin,local area
+153,"Drogheda, Louth",Louth,local area
+154,"Drogheda, Meath",Meath,local area
+155,"Drumcondra, Dublin 3",Dublin,local area
+156,"Drumcondra, Dublin 9",Dublin,local area
+157,Dublin,Dublin,county
+158,Dublin 1,Dublin,postal district
+159,Dublin 10,Dublin,postal district
+160,Dublin 11,Dublin,postal district
+161,Dublin 12,Dublin,postal district
+162,Dublin 13,Dublin,postal district
+163,Dublin 14,Dublin,postal district
+164,Dublin 15,Dublin,postal district
+165,Dublin 16,Dublin,postal district
+166,Dublin 17,Dublin,postal district
+167,Dublin 18,Dublin,postal district
+168,Dublin 2,Dublin,postal district
+169,Dublin 20,Dublin,postal district
+170,Dublin 24,Dublin,postal district
+171,Dublin 3,Dublin,postal district
+172,Dublin 4,Dublin,postal district
+173,Dublin 5,Dublin,postal district
+174,Dublin 6,Dublin,postal district
+175,Dublin 6W,Dublin,postal district
+176,Dublin 7,Dublin,postal district
+177,Dublin 8,Dublin,postal district
+178,Dublin 9,Dublin,postal district
+179,"Duleek, Meath",Meath,local area
+180,"Dun Laoghaire, Dublin",Dublin,local area
+181,"Dunboyne, Meath",Meath,local area
+182,"Dundalk, Louth",Louth,local area
+183,"Dundrum, Dublin 14",Dublin,local area
+184,"Dundrum, Dublin 16",Dublin,local area
+185,"Dungarvan, Waterford",Waterford,local area
+186,"Dunmanway, Cork",Cork,local area
+187,"Dunmore East, Waterford",Waterford,local area
+188,"Dunmore Road, Waterford",Waterford,local area
+189,"Dunshaughlin, Meath",Meath,local area
+190,"East Wall, Dublin 3",Dublin,local area
+191,"Edenderry, Offaly",Offaly,local area
+192,"Edgeworthstown, Longford",Longford,local area
+193,"Enfield, Meath",Meath,local area
+194,"Ennis, Clare",Clare,local area
+195,"Enniscorthy, Wexford",Wexford,local area
+196,"Fairview, Dublin 3",Dublin,local area
+197,"Fermoy, Cork",Cork,local area
+198,"Ferns, Wexford",Wexford,local area
+199,"Ferrybank, Waterford",Waterford,local area
+200,"Fethard, Tipperary",Tipperary,local area
+201,"Finglas, Dublin 11",Dublin,local area
+202,"Firhouse, Dublin 24",Dublin,local area
+203,"Foxford, Mayo",Mayo,local area
+204,"Foxrock, Dublin 18",Dublin,local area
+205,"Frankfield, Cork",Cork,local area
+206,"Freshford, Kilkenny",Kilkenny,local area
+207,Galway,Galway,county
+208,Galway City,Galway,town
+209,"Glanmire, Cork",Cork,local area
+210,"Glasnevin, Dublin 11",Dublin,local area
+211,"Glasnevin, Dublin 9",Dublin,local area
+212,"Glenageary, Dublin",Dublin,local area
+213,"Goatstown, Dublin 14",Dublin,local area
+214,"Gorey, Wexford",Wexford,local area
+215,"Gort, Galway",Galway,local area
+216,"Graiguecullen, Carlow",Carlow,local area
+217,"Grand Canal Dock, Dublin 2",Dublin,local area
+218,"Grand Canal Square, Dublin 2",Dublin,local area
+219,"Greystones, Wicklow",Wicklow,local area
+220,"Hanover Quay, Dublin 2",Dublin,local area
+221,"Harolds Cross, Dublin 6",Dublin,local area
+222,"Harolds Cross, Dublin 6W",Dublin,local area
+223,"Headford, Galway",Galway,local area
+224,"Howth, Dublin",Dublin,local area
+225,"I.F.S.C., Dublin 1",Dublin,local area
+226,"Inchicore, Dublin 8",Dublin,local area
+227,"Inner Ring Road, Waterford",Waterford,local area
+228,"Irishtown, Dublin 4",Dublin,local area
+229,"Islandbridge, Dublin 8",Dublin,local area
+230,"Johns Hill, Waterford",Waterford,local area
+231,"Kanturk, Cork",Cork,local area
+232,"Kells, Kilkenny",Kilkenny,local area
+233,"Kells, Meath",Meath,local area
+234,"Kenmare, Kerry",Kerry,local area
+235,Kerry,Kerry,county
+236,"Kilbeggan, Westmeath",Westmeath,local area
+237,"Kilcock, Kildare",Kildare,local area
+238,"Kilcoole, Wicklow",Wicklow,local area
+239,"Kilcullen, Kildare",Kildare,local area
+240,Kildare,Kildare,county
+241,Kildare Town,Kildare,town
+242,Kilkenny,Kilkenny,county
+243,Kilkenny City,Kilkenny,town
+244,"Kill, Kildare",Kildare,local area
+245,"Killaloe, Clare",Clare,local area
+246,"Killarney, Kerry",Kerry,local area
+247,"Killester, Dublin 5",Dublin,local area
+248,"Killiney, Dublin",Dublin,local area
+249,"Killorglin, Kerry",Kerry,local area
+250,"Kilmainham , Dublin 8",Dublin,local area
+251,"Kilmallock, Limerick",Limerick,local area
+252,"Kilrush, Clare",Clare,local area
+253,"Kimmage, Dublin 12",Dublin,local area
+254,"Kingscourt, Cavan",Cavan,local area
+255,"Kinnegad, Westmeath",Westmeath,local area
+256,"Kinsale, Cork",Cork,local area
+257,"Kinsealy, Dublin",Dublin,local area
+258,"Knocklyon, Dublin 16",Dublin,local area
+259,"Knocknacarra, Galway",Galway,local area
+260,Laois,Laois,county
+261,"Laytown, Meath",Meath,local area
+262,Leitrim,Leitrim,county
+263,"Leixlip, Kildare",Kildare,local area
+264,"Leopardstown, Dublin 18",Dublin,local area
+265,"Letterkenny, Donegal",Donegal,local area
+266,"Lifford, Donegal",Donegal,local area
+267,Limerick,Limerick,county
+268,Limerick City,Limerick,town
+269,"Lismore, Waterford",Waterford,local area
+270,"Listowel, Kerry",Kerry,local area
+271,Longford,Longford,county
+272,Longford Town,Longford,town
+273,"Lough Gill, Sligo",Sligo,local area
+274,"Loughrea, Galway",Galway,local area
+275,Louth,Louth,county
+276,"Lower Mount Street, Dublin 2",Dublin,local area
+277,"Lucan, Dublin",Dublin,local area
+278,"Lusk, Dublin",Dublin,local area
+279,"Macroom, Cork",Cork,local area
+280,"Malahide Road, Dublin 17",Dublin,local area
+281,"Malahide, Dublin",Dublin,local area
+282,"Mallow, Cork",Cork,local area
+283,"Manorhamilton, Leitrim",Leitrim,local area
+284,"Marino, Dublin 3",Dublin,local area
+285,"Mary Street, Waterford",Waterford,local area
+286,"Maynooth, Kildare",Kildare,local area
+287,Mayo,Mayo,county
+288,"Meakstown, Dublin 11",Dublin,local area
+289,Meath,Meath,county
+290,"Merrion, Dublin 4",Dublin,local area
+291,"Midleton, Cork",Cork,local area
+292,"Millstreet, Cork",Cork,local area
+293,"Milltown, Dublin 6",Dublin,local area
+294,"Mitchelstown, Cork",Cork,local area
+295,"Moate, Westmeath",Westmeath,local area
+296,Monaghan,Monaghan,county
+297,Monaghan Town,Monaghan,town
+298,"Monasterevin, Kildare",Kildare,local area
+299,"Monivea, Galway",Galway,local area
+300,"Monkstown, Dublin",Dublin,local area
+301,"Montenotte, Cork",Cork,local area
+302,"Mount Merrion, Dublin",Dublin,local area
+303,"Mountmellick, Laois",Laois,local area
+304,"Mountrath, Laois",Laois,local area
+305,"Moycullen, Galway",Galway,local area
+306,"Mulgannon, Wexford",Wexford,local area
+307,"Mulhuddart, Dublin 15",Dublin,local area
+308,"Mullingar, Westmeath",Westmeath,local area
+309,"Naas, Kildare",Kildare,local area
+310,"Navan Road, Dublin 7",Dublin,local area
+311,"Navan, Meath",Meath,local area
+312,"Nenagh, Tipperary",Tipperary,local area
+313,"New Ross, Wexford",Wexford,local area
+314,"Newbridge, Kildare",Kildare,local area
+315,"Newcastle West, Limerick",Limerick,local area
+316,"Newcastle, Galway",Galway,local area
+317,"Newmarket-On-Fergus, Clare",Clare,local area
+318,"Newtownforbes, Longford",Longford,local area
+319,"Newtownmountkennedy, Wicklow",Wicklow,local area
+320,"North Circular Road, Dublin 7",Dublin,local area
+321,"North Strand, Dublin 3",Dublin,local area
+322,"Northern Cross, Dublin 17",Dublin,local area
+323,Offaly,Offaly,county
+324,"Old Cratloe Road, Limerick",Limerick,local area
+325,"Ongar, Dublin 15",Dublin,local area
+326,"Oranmore, Galway",Galway,local area
+327,"Oughterard, Galway",Galway,local area
+328,"Palmerstown, Dublin 20",Dublin,local area
+329,"Parnell Street, Dublin 1",Dublin,local area
+330,"Passage West, Cork",Cork,local area
+331,"Pearse Street, Dublin 2",Dublin,local area
+332,"Pembroke, Dublin 4",Dublin,local area
+333,"Penrose Lane, Waterford",Waterford,local area
+334,"Phibsboro, Dublin 7",Dublin,local area
+335,"Poleberry, Waterford",Waterford,local area
+336,"Portarlington, Laois",Laois,local area
+337,"Porterstown, Dublin 15",Dublin,local area
+338,"Portlaoise, Laois",Laois,local area
+339,"Portlaw, Waterford",Waterford,local area
+340,"Portmarnock, Dublin",Dublin,local area
+341,"Portobello, Dublin 8",Dublin,local area
+342,"Portumna, Galway",Galway,local area
+343,"Raheen, Limerick",Limerick,local area
+344,"Raheny, Dublin 5",Dublin,local area
+345,"Rahoon, Galway",Galway,local area
+346,"Railway Square, Waterford",Waterford,local area
+347,"Ranelagh, Dublin 6",Dublin,local area
+348,"Rathangan, Kildare",Kildare,local area
+349,"Rathcoole, Dublin",Dublin,local area
+350,"Rathcormac, Cork",Cork,local area
+351,"Rathfarnham, Dublin 14",Dublin,local area
+352,"Rathfarnham, Dublin 16",Dublin,local area
+353,"Rathgar, Dublin 6",Dublin,local area
+354,"Rathmines, Dublin 6",Dublin,local area
+355,"Rathnew, Wicklow",Wicklow,local area
+356,"Ratoath, Meath",Meath,local area
+357,"Renmore, Galway",Galway,local area
+358,"Rialto, Dublin 8",Dublin,local area
+359,"Ringaskiddy, Cork",Cork,local area
+360,"Ringsend, Dublin 4",Dublin,local area
+361,"Rochestown, Cork",Cork,local area
+362,"Roscam, Galway",Galway,local area
+363,Roscommon,Roscommon,county
+364,Roscommon Town,Roscommon,town
+365,"Roscrea, Tipperary",Tipperary,local area
+366,"Rosslare, Wexford",Wexford,local area
+367,"Royal Canal Park, Dublin 15",Dublin,local area
+368,"Rush, Dublin",Dublin,local area
+369,"Saggart, Dublin",Dublin,local area
+370,"Sallins, Kildare",Kildare,local area
+371,"Salthill, Galway",Galway,local area
+372,"Sandycove, Dublin",Dublin,local area
+373,"Sandyford, Dublin 16",Dublin,local area
+374,"Sandyford, Dublin 18",Dublin,local area
+375,"Sandymount, Dublin 4",Dublin,local area
+376,"Santry, Dublin 9",Dublin,local area
+377,"Scotch Quay, Waterford",Waterford,local area
+378,"Shankill, Dublin",Dublin,local area
+379,"Shannon, Clare",Clare,local area
+380,"Sixmilebridge, Clare",Clare,local area
+381,"Skerries, Dublin",Dublin,local area
+382,"Skibbereen, Cork",Cork,local area
+383,Sligo,Sligo,county
+384,Sligo Town,Sligo,town
+385,"Smithfield, Dublin 7",Dublin,local area
+386,"South Circular Road, Dublin 8",Dublin,local area
+387,"Spencer Dock, Dublin 1",Dublin,local area
+388,"St Margarets Road, Dublin 11",Dublin,local area
+389,"Stamullen, Meath",Meath,local area
+390,"Stepaside, Dublin 18",Dublin,local area
+391,"Stillorgan, Dublin",Dublin,local area
+392,"Stoneybatter, Dublin 7",Dublin,local area
+393,"Strandhill, Sligo",Sligo,local area
+394,"Stranorlar, Donegal",Donegal,local area
+395,"Strokestown, Roscommon",Roscommon,local area
+396,"Summerhill, Dublin 1",Dublin,local area
+397,"Sutton, Dublin 13",Dublin,local area
+398,"Swinford, Mayo",Mayo,local area
+399,"Swords, Dublin",Dublin,local area
+400,"Tallaght, Dublin 24",Dublin,local area
+401,"Tara Street, Dublin 2",Dublin,local area
+402,"Templars Hall, Waterford",Waterford,local area
+403,"Temple Bar, Dublin 2",Dublin,local area
+404,"Templemore, Tipperary",Tipperary,local area
+405,"Templeogue, Dublin 6W",Dublin,local area
+406,"Terenure, Dublin 6",Dublin,local area
+407,"Terenure, Dublin 6W",Dublin,local area
+408,"The Coombe, Dublin 8",Dublin,local area
+409,"Thomastown, Kilkenny",Kilkenny,local area
+410,"Thurles, Tipperary",Tipperary,local area
+411,Tipperary,Tipperary,county
+412,Tipperary Town,Tipperary,town
+413,"Tivoli, Cork",Cork,local area
+414,"Tower, Cork",Cork,local area
+415,"Townsend Street, Dublin 2",Dublin,local area
+416,"Tralee, Kerry",Kerry,local area
+417,"Tramore, Waterford",Waterford,local area
+418,"Trim, Meath",Meath,local area
+419,"Tuam, Galway",Galway,local area
+420,"Tubbercurry, Sligo",Sligo,local area
+421,"Tullamore, Offaly",Offaly,local area
+422,"Tullow, Carlow",Carlow,local area
+423,"Tyrrelstown, Dublin 15",Dublin,local area
+424,"Virginia, Cavan",Cavan,local area
+425,"Walkinstown, Dublin 12",Dublin,local area
+426,Waterford,Waterford,county
+427,Waterford City,Waterford,town
+428,"Wellpark, Galway",Galway,local area
+429,Westmeath,Westmeath,county
+430,"Westport, Mayo",Mayo,local area
+431,Wexford,Wexford,county
+432,"Whitegate, Cork",Cork,local area
+433,"Whitehall, Dublin 9",Dublin,local area
+434,Wicklow,Wicklow,county
+435,Wicklow Town,Wicklow,town
+436,"Wilton, Cork",Cork,local area
+437,"Woodquay, Galway",Galway,local area
+438,"Youghal, Cork",Cork,local area
